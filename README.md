@@ -32,7 +32,7 @@ Exercism_studing_practice/
         │                   └── Greeter.java
         └── lasagna/
             └── ...
-          ...
+          ...and more exercises(e mais exercícios)
 ```
   
 ## 🛠️ Tecnologias Utilizadas
